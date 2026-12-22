@@ -71,6 +71,8 @@ Project is made open source and **free for all.**<br>
 ### `Features`
 > **[See list of features](https://github.com/Refloow/Steam-Card-Bot-PRO/blob/master/.github/FEATURES.md)**<br>
 > **[See version changelogs](https://github.com/Refloow/Steam-Card-Bot-PRO/blob/master/.github/changelog.md)**<br>
+### `Run 24/7 Without CMD Windows`
+> **[Refloow Process Manager (Free Desktop Supervisor)](https://refloow.com/open-source-software/refloow-process-manager)** · **[24/7 Setup Guide](https://refloow.com/open-source-software/guides/how-to-run-steam-bot-24-7-free-pc)**<br>
 ### `Policies & Agreements`
 > **[User Agreement](https://github.com/Refloow/Steam-Card-Bot-PRO/blob/master/.github/USER_AGREEMENT.md)**<br>
 > **[Security Policy](https://github.com/Refloow/Steam-Card-Bot-PRO/security/policy)**<br>
